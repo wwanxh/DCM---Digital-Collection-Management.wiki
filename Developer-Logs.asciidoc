@@ -12,9 +12,9 @@
 
 **Document Conversion Patterns Supported:**
 -------------------------------------------------------------------------------------------------
-A : TIFF -> 3 versions -> PDF/A 3B with Raws Moved to the Output Directory (Lossless, lossy 50 30) 
-A1: TIFF -> 3 versions -> PDF/A 3B with Raws Copied to the Output Directory (Lossless, lossy 50 30) 
-A2: TIFF -> 3 versions -> PDF/A 3B with Raws Remaining (Lossless, lossy 50 30) 
+A : TIFF -> 3 Levels of Compression -> PDF/A 3B with Raws Moved to the Output Directory (Lossless, lossy 50 30) 
+A1: TIFF -> 3 Levels of Compression-> PDF/A 3B with Raws Copied to the Output Directory (Lossless, lossy 50 30) 
+A2: TIFF -> 3 Levels of Compression -> PDF/A 3B with Raws Remaining (Lossless, lossy 50 30) 
 B1: TIFF -> PDF/A 3B with RAWs Moving
 B2: TIFF -> PDF/A 3B with RAWs Copying
 B3: TIFF -> PDF/A 3B only
