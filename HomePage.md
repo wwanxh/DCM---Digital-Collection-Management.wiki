@@ -55,3 +55,6 @@ The Project of Afghanistan digital collections Website:  http://www.afghandata.o
 **## DEVELOPMENT UPDATES**
 
 [Developer's Log](https://github.com/wwanxh/DCM---Digital-Collection-Management/wiki/Developer-Logs)
+
+
+***
