@@ -11,6 +11,8 @@ The software has processed and tested around 1,5000 titles (roughly 1 million pa
 
 The Project of Afghanistan digital collections Website:  http://www.afghandata.org
 
+This project is under supervision of Yan Han (https://new.library.arizona.edu/people/yan-han)
+
 ***
 
 **## Document Conversion Patterns Supported:**
